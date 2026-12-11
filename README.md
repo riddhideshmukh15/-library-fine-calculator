@@ -53,4 +53,4 @@ python library_fine.py
 - Applying fine calculation logic.
 
 ## 👩‍💻 Author
-Created as a beginner-friendly Python project to practice programming concepts and improve logical thinking.
+**Riddhi Deshmukh**
