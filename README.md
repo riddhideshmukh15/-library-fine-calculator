@@ -1,14 +1,14 @@
 # 📚 Library Fine Management System
 
 ## 📌 Description
-The Library Fine Management System is a Python-based project that helps manage library fines for students who return books late. It calculates fines based on the number of late days, maintains student records, and allows users to update payment status.
+The Library Fine Management System is a menu-driven Python project designed to manage library fines for students who return books late. It calculates fines based on late days, stores student records, tracks payment status, and allows users to search for student records.
 
 ## ✨ Features
 
-1. **Calculate Fine:** Calculates library fines based on the number of late days.
-2. **View All Records:** Displays all student records, including book names, late days, fines, and payment status.
+1. **Calculate Fine:** Calculates fines according to the number of late days.
+2. **View All Records:** Displays all student records, including student names, book names, late days, fine amounts, and payment status.
 3. **Pay Fine:** Allows users to mark unpaid fines as paid.
-4. **Payment Status:** Keeps track of whether a fine is Paid or Unpaid.
+4. **Search Student:** Searches for a student by name and displays their book details, fine amount, and payment status.
 5. **Exit:** Safely exits the program.
 
 ## 💰 Fine Calculation Rules
@@ -24,30 +24,33 @@ The Library Fine Management System is a Python-based project that helps manage l
 - Python 3
 - Lists
 - While Loop
+- For Loop
 - If-Else Statements
 - Conditional Statements
 - Enumerate Function
+- String Methods (`lower()`)
 - User Input and Output
 
 ## ▶️ How to Run
 
 1. Install Python on your computer.
-2. Download or clone this repository.
-3. Open the project folder in VS Code or any Python editor.
-4. Run the Python file:
+2. Clone or download this repository.
+3. Open the project folder in VS Code.
+4. Run the following command:
 
 ```bash
 python library_fine.py
 ```
 
-5. Select an option from the menu.
+5. Select an option from the menu to manage library fine records.
 
 ## 🎯 Learning Outcomes
-- Understanding list operations.
-- Applying conditional statements.
-- Using loops for menu-driven programs.
-- Managing records using nested lists.
-- Implementing a simple fine calculation system.
+- Understanding list operations and nested lists.
+- Implementing menu-driven programs.
+- Using loops and conditional statements.
+- Performing case-insensitive student searches.
+- Managing records and updating payment status.
+- Applying fine calculation logic.
 
 ## 👩‍💻 Author
-**Riddhi Deshmukh**
+Created as a beginner-friendly Python project to practice programming concepts and improve logical thinking.
