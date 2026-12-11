@@ -5,7 +5,8 @@ while True:
     print("1. Calculate Fine")
     print("2. View All Records")
     print("3. Pay Fine")
-    print("4. Exit")
+    print("4. Search Student")
+    print("5. Exit")
 
     choice = input("Enter your choice: ")
 
@@ -61,8 +62,19 @@ while True:
                     print("Already paid.")
             else:
                 print("Invalid number.")
-                
-    elif choice == "4":
+    elif choice=="4":
+        name=input("Enter student name:")
+        found=False
+        for record in records:
+            if record [0].lower()==name.lower():
+                print("Student",record[0])
+                print("Book:",record[1])
+                print("Fine:Rs.",record[3])
+                print("Status:",record[4])
+        found = True
+        if found==False:
+            print("Record not found.")                
+    elif choice == "5":
         print("Thank you for using Library Fine Management System!")
         break
 
