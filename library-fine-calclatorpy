@@ -6,7 +6,8 @@ while True:
     print("2. View All Records")
     print("3. Pay Fine")
     print("4. Search Student")
-    print("5. Exit")
+    print("5. Delete record")
+    print("6. Exit")
 
     choice = input("Enter your choice: ")
 
@@ -73,8 +74,23 @@ while True:
                 print("Status:",record[4])
         found = True
         if found==False:
-            print("Record not found.")                
-    elif choice == "5":
+            print("Record not found.") 
+    elif choice=="5":
+        if len(records) == 0:
+            print("No records to delete.")
+        else:
+            for i, record in enumerate(records, 1):
+                print(i, record[0], "-", record[1])
+
+            number = int(input("Enter record number to delete: "))
+
+            if 1 <= number <= len(records):
+                records.pop(number - 1)
+                print("Record deleted!")
+            else:
+                print("Invalid number.")
+               
+    elif choice == "6":
         print("Thank you for using Library Fine Management System!")
         break
 
