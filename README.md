@@ -1,59 +1,56 @@
 # 📚 Library Fine Management System
 
-## Description
-The Library Fine Management System is a Python-based project that helps manage student library fines. It allows users to calculate fines for late book returns, view records, mark fines as paid, search for students, and delete records.
+## 📌 Description
+The Library Fine Management System is a menu-driven Python project designed to manage library fines for students who return books late. It calculates fines, maintains student records, tracks payment status, searches for students, and generates a summary of collected and pending fines.
 
-## Features
+## ✨ Features
 
-1. **Calculate Fine** – Calculates the fine based on the number of late days.
-2. **View All Records** – Displays all student records with book details, fine amount, and payment status.
-3. **Pay Fine** – Allows users to mark an unpaid fine as paid.
-4. **Search Student** – Searches for a student and displays their fine details.
-5. **Delete Record** – Deletes a selected record from the system.
-6. **Exit** – Closes the program.
+1. **Calculate Fine:** Calculates fines based on the number of late days.
+2. **View All Records:** Displays all student records, book details, fine amounts, and payment status.
+3. **Pay Fine:** Allows users to mark unpaid fines as paid.
+4. **Search Student:** Searches for student records by name.
+5. **Fine Summary:** Displays total records, total fines, paid amounts, and pending amounts.
+6. **Exit:** Safely exits the program.
 
-## Fine Calculation Rules
+## 💰 Fine Calculation Rules
 
 | Late Days | Fine |
 |---|---|
 | 0 days | ₹0 |
 | 1–5 days | ₹2 per day |
-| 6–10 days | ₹2 for first 5 days + ₹5 per additional day |
-| More than 10 days | ₹35 + ₹10 per additional day |
+| 6–10 days | ₹5 per additional day |
+| More than 10 days | ₹10 per additional day |
 
-## Concepts Used
-- Python Lists
-- While Loop
-- For Loop
-- If-Else Conditions
-- Nested Conditions
-- User Input and Output
-- `append()` method
-- `pop()` method
-- `enumerate()` function
-- `len()` function
+## 🛠️ Technologies Used
+- Python 3
+- Lists and Nested Lists
+- While Loop and For Loop
+- If-Else Statements
+- Conditional Statements
+- Enumerate Function
 - String Methods (`lower()`)
+- User Input and Output
 
-## How It Works
-1. The program displays a menu of six options.
-2. The user selects an operation.
-3. Student name, book name, and late days are entered to calculate the fine.
-4. Records are stored in a list.
-5. Users can view, search, update payment status, or delete records.
-6. The program continues until the user selects Exit.
+## ▶️ How to Run
 
-## Future Improvements
-- Store records permanently using file handling.
-- Add student ID for better record management.
-- Generate detailed fine receipts.
-- Prevent duplicate student records.
+1. Install Python on your computer.
+2. Clone or download this repository.
+3. Open the project folder in VS Code.
+4. Run the Python file:
 
-## Language
-Python 3
+```bash
+python library_fine.py
+```
 
-## Author
-Riddhi Deshmukh
+5. Select an option from the menu.
 
+## 🎯 Learning Outcomes
+- Understanding lists and nested lists.
+- Implementing menu-driven programs.
+- Applying loops and conditional statements.
+- Searching and managing student records.
+- Updating payment status.
+- Calculating total, paid, and pending amounts.
 
-
-
+## 👩‍💻 Author
+Created as a Python project to practice programming concepts and improve logical thinking.
