@@ -7,7 +7,8 @@ while True:
     print("3. Pay Fine")
     print("4. Search Student")
     print("5. Delete record")
-    print("6. Exit")
+    print("6  Fine summary")
+    print("7. Exit")
 
     choice = input("Enter your choice: ")
 
@@ -89,8 +90,28 @@ while True:
                 print("Record deleted!")
             else:
                 print("Invalid number.")
+    elif choice=="6":
+    
+        total = 0
+        paid = 0
+        pending = 0
+
+        for record in records:
+            total += record[3]
+
+            if record[4] == "Paid":
+                paid += record[3]
+            else:
+                pending += record[3]
+
+        print("\n===== FINE SUMMARY =====")
+        print("Total Records:", len(records))
+        print("Total Fine: Rs.", total)
+        print("Paid Amount: Rs.", paid)
+        print("Pending Amount: Rs.", pending)
+
                
-    elif choice == "6":
+    elif choice == "7":
         print("Thank you for using Library Fine Management System!")
         break
 
