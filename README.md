@@ -53,4 +53,4 @@ python library_fine.py
 - Calculating total, paid, and pending amounts.
 
 ## 👩‍💻 Author
-Created as a Python project to practice programming concepts and improve logical thinking.
+**Riddhi Deshmukh**
